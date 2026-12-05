@@ -35,7 +35,7 @@
 - [Power Pages Helper 2.0: Code Sites, Pickers and the Right Data Model](https://olashyn.dev/power-pages-helper-v2/)
 - [Server Logic in Practice: The Good, the Bad, the Ugly](https://olashyn.dev/server-logic-the-good-the-bad-the-ugly/)
 - [Modern Web Guidance on a real site - what it fixed and what it broke](https://olashyn.dev/modern-web-guidance/)
-- [Supported isn't the same as working - Astro in Power Pages](https://olashyn.dev/astro-in-power-page/)
+- [Supported isn&#39;t the same as working - Astro in Power Pages](https://olashyn.dev/astro-in-power-page/)
 - [Automating Power Pages Administration with PAC CLI](https://olashyn.dev/automating-power-page-administration-with-pac-cli/)
 <!-- BLOG-POST-LIST:END -->
 
